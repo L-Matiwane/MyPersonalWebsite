@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+    --base-color: #ffffff;
+    --text-color: #000000;
+    --primary-color: #ffc06e;
+    --secondary-color: #8d8dff;
+    --colour-1: #f9f6f3;
+    --colour-2: #f3f7f9;
+    --colour-3: #FF6347;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+}
+
+body {
+    padding: 1em;
+    background-color: var(--base-color);
+}
+
+h1, h2, h3 {
+    font-family: Merriweather, Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+    margin: 1em auto 3em auto;
+    width: min(1000px, 100%);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 2em;
+}
+
+nav li:first-child {
+    margin-right: auto;
+    font-family: merriweather, Poppins;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+header, section {
+    margin: 2em auto;
+    width: min(75em, 100%);
+    background-color: var(--colour-1);
+    padding: min(2em, 15%);
+    border-radius: 1em;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3em;
+}
+
+header img {
+    width: 300px;
+    height: 400px;
+    border-radius: 1em;
+    object-fit: cover;
+}
+
+.text-container {
+    flex: 0 1 34em;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.text-container p {
+    margin: .75em 0 1em 0;
+    font-size: 1.25rem;
+}
+
+.cta-button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: var(--primary-color);
+    padding: .75em 1.25em;
+    border-radius: .5em;
+    font-weight: 600;
+}
+
+.secondary {
+    background-color: var(--secondary-color);
+}
+
+section {
+    padding: 3em min(2em, 15%);
+    background-color: var(--colour-2);
+    text-align: center;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+section p {
+    margin-top: 1em;
+    font-size: 1.25rem;
+}
+
+.si-section{
+    background-color: var(--colour-1);
+}
+
+.si-section .flex-container{
+    flex-direction: row-reverse;
+}
+
+.si-section img{
+    border-radius: 1em;
+    object-fit: cover;
+}
+
+.si-section .text-container{
+    text-align: left;
+}
+
+/* 1. Aligns text to the left so it looks neat next to images */
+.text-container {
+    text-align: left;
+}
+
+/* 2. The magic rule that reverses the layout order for alternating sections */
+.flex-container.reversed {
+    flex-direction: row-reverse;
+}
+
+/* 3. Adds rounded corners to section images */
+section img {
+    border-radius: 1em;
+    object-fit: cover;
+}
+
+footer {
+    margin: 6em auto 3em auto;
+    width: min(1000px, 100%); /* Keeps it aligned with your navigation links up top */
+    padding: 0 1em;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 4em; /* This spreads your links much further apart */
+}
+
+.footer-links a {
+    text-decoration: none; /* Removes the ugly default blue underline */
+    color: var(--text-color); /* Forces it to use your clean black/dark color */
+    font-size: 1rem;
+    font-weight: 500;
+    transition: text-decoration 0.2s ease;
+}
+
+/* Adds a clean underline style only when you hover over them */
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
